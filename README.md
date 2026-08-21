@@ -1,3 +1,5 @@
+
+
 # UnityVehicle-AdvanceHingeJointManager   
 ![image](https://github.com/user-attachments/assets/be0d9de8-bdd5-4674-bb6e-92b2b0a6416f)  
 # 使用步骤  
@@ -49,4 +51,4 @@ Run game
 When running the game, you can control the joint movements through the set buttons. The script will handle the state of the joints and ensure that the motor is only activated when needed.  
 # Important Note  
 Ensure that all hinge joints are valid, otherwise the removed joints will not be controlled.  
-The DisabAllMotors method can be used to disable all motor controls when needed.  
+The DisableAllMotors method can be used to disable all motor controls when needed.
